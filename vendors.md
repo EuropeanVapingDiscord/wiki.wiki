@@ -1,5 +1,5 @@
 ### Vendors
-This wiki is a work in progress. Please contact the moderators via [modmail](https://www.reddit.com/message/compose?to=%2Fr%2FSimplexVaping) with any suggestions or contents that could be valuable addition to the wiki.
+This wiki is a work in progress. Please contact the moderators via [modmail] with any suggestions or contents that could be valuable addition to the wiki.
 
 #### Asia
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
