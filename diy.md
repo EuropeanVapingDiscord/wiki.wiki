@@ -1,6 +1,7 @@
 #### Ultrasonic Cleaner
-Ultrasonic Cleaner | Price | Volume | Auto-off |
-|:-----------|:------------:|:------------:|:------------:|:------------:|
+
+Ultrasonic Cleaner | Price | Volume | Auto-off|
+|:-----------|:------------:|:------------:|:------------:|
 [KingRoad VGT-2000](https://www.fasttech.com/products/0/10022833/5003000-kingroad-vgt-2000-ultrasonic-cleaner-washing) | €35 | 600ml | 0.0 ~ 60min |
 [Skymen JP-890](https://www.fasttech.com/products/0/10025812/5612202-skymen-jp-890-ultrasonic-cleaner-washing-machine) | €40 | 600ml | 0.0 ~ 30min |
 [VGT-2000](https://www.fasttech.com/products/0/10009608/1847409-vgt-2000-digital-ultrasonic-cleaner-600ml) | €35 | 600ml | 3.0 ~ 8.0min |
@@ -11,8 +12,8 @@ Ultrasonic Cleaner | Price | Volume | Auto-off |
 [KingRoad VGT-990](https://www.fasttech.com/products/0/10022833/5002901-kingroad-vgt-990-ultrasonic-cleaner-washing) | €35 | 750ml | 1.5 ~ 8.0min |
 [GT Sonic VGT-1200](https://www.fasttech.com/products/0/10036509/7950100-gt-sonic-vgt-1200-ultrasonic-cleaner) | €60 | 900ml | 1.5 ~ 8.0min |
 [GT Sonic VGT-6250](https://www.fasttech.com/products/0/10036509/7950300-gt-sonic-vgt-6250-ultrasonic-cleaner) | €35 | 2500ml | 1.5 ~ 8.0min |
-
 ---
+
 #### Scales
 Scale | Price | Readability | Capacity | Auto-off | Batteries | AC adapter | Calibration Weight |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
