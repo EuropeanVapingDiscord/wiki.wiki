@@ -1,7 +1,7 @@
-###Vendors
+### Vendors
 This wiki is a work in progress. Please contact the moderators via [modmail](https://www.reddit.com/message/compose?to=%2Fr%2FSimplexVaping) with any suggestions or contents that could be valuable addition to the wiki.
 
-####Asia
+#### Asia
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | 3avape | | | | | | | |
@@ -13,17 +13,17 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Heaven Gifts | | | | | | | |
 | HOTECIG | | | | | | | |
 
-####Bulgaria
+#### Bulgaria
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | The Chosen Few | Yes | | | Yes | Yes | | |
 
-####Cyprus
+#### Cyprus
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Mix n Match e-liquids | | | | | | | |
 
-####Czech Republic
+#### Czech Republic
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | VašeCigareta | | | | | | | |
@@ -32,7 +32,7 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | eJuice | | | | | | | |
 | Vaporism | | | | | | | |
 
-####Denmark
+#### Denmark
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | 1Life | | | | | | | |
@@ -43,20 +43,20 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Pink Mule | | | | | | | |
 | SMOKE-IT | | | | | | | |
 
-####Estonia
+#### Estonia
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Epiip | | | | | | | |
 | Smoki | | | | | | | |
 | Spezz | | | | | | | |
 
-####Finland
+#### Finland
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Puffila | | | | | | | |
 | Vapetalo | | | | | | | |
 
-####France
+#### France
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | A Toute Vapeur | | | | | | | |
@@ -84,7 +84,7 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Vapote Style | | | | | | | |
 | Vincent dans les Vapes | | | | | | | |
 
-####Germany
+#### Germany
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | 123Liquids | | | | | | | |
@@ -115,13 +115,13 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Vapor-Freak | | | | | | | |
 | ZAZO | | | | | | | |
 
-####Greece
+#### Greece
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Atmistique | | | | | | | |
 | Atmomixani | | | | | | | |
 
-####Ireland
+#### Ireland
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Bargain Vapour | | | | | | | |
@@ -141,14 +141,14 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Vapourpal | | | | | | | |
 | Vape Wild | | | | | | | |
 
-####Italy
+#### Italy
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Smo-king | | | | | | | |
 | Svapem | | | | | | | |
 | Svapoweb | | | | | | | |
 
-####Netherlands
+#### Netherlands
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Damp-e | | | | | | | |
@@ -176,7 +176,7 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | VapeXperience | | | | | | | |
 | Zwoofs | | | | | | | |
 
-####Norway
+#### Norway
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Dampevarer | | | | | | | |
@@ -189,31 +189,31 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Nosmoke | | | | | | | |
 | PGVG | | | | | | | |
 
-####Poland
+#### Poland
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | E-dym | | | | | | | |
 | Ego2 | | | | | | | |
 
-####Romania
+#### Romania
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Tigara Electronica | | | | | | | |
 | Toscana Mall | | | | | | | |
 
-####Slovenia
+#### Slovenia
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Belidim | | | | | | | |
 | Nimbus | | | | | | | |
 
-####Spain
+#### Spain
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Spain Cigar | | | | | | | |
 | VapVip | | | | | | | |
 
-####Sweden
+#### Sweden
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Cigge | | | | | | | |
@@ -228,7 +228,7 @@ This wiki is a work in progress. Please contact the moderators via [modmail](htt
 | Vapor Store | | | | | | | |
 | Ångfabriken | | | | | | | |
 
-####United Kingdom
+#### United Kingdom
 | Vendor | Hardware | E-Liquid | Short Fill | Concentrates | One Shot | Nicotine Shot | PG/VG |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | Ape Vaping | | | | | | | |
