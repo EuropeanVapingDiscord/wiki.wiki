@@ -1,8 +1,8 @@
-###Hardware
+### Hardware
 This wiki is a work in progress. Please contact the moderators via [modmail](https://www.reddit.com/message/compose?to=%2Fr%2Fecr_eu) with any suggestions or contents that could be valuable addition to the wiki.
 
 ---
-####Starter Kits
+#### Starter Kits
 Product | Price | Battery | Capacity | Mode | Wattage | A.I.O | TPD Compliant |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Aspire - Breeze](http://www.aspirecig.com/aspire-kits/aspire-kits463.html) | €20 | 650 mAh | 2.0ml | Bypass | | Yes | Yes |
@@ -22,7 +22,7 @@ Product | Price | Battery | Capacity | Mode | Wattage | A.I.O | TPD Compliant |
 [Joyetech - Exceed D19](http://www.joyetech.com/product/exceed-d19-kit/) | €30 | 1500 mAh | 2.0ml | Bypass / Constant | | | Yes |
 
 ---
-####Pod Systems
+#### Pod Systems
 Product | Price | Battery | Capacity | Pre-filled | Nicotine mg/ml | Nicotine Salt | A.I.O | TPD Compliant |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [BŌ - BŌ One](http://bovaping.com/) | €30 | 380 mAh | 1.5ml | Yes | 0 - 8 - 16 | | Yes | Yes |
@@ -31,7 +31,7 @@ Product | Price | Battery | Capacity | Pre-filled | Nicotine mg/ml | Nicotine Sa
 [Joyetech - Dolphin](http://www.joyetech.com/product/atopack-dolphin/) | €25 | 2100 mAh | 2.0ml | | | | Yes | Yes |
 
 ---
-####Mouth To Lung Atomizers
+#### Mouth To Lung Atomizers
 Model | Price | Clearomizer | RTA | RBA | RDA | Capacity | Diameter | TPD Compliant |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Aspire - Nautilus 2](http://www.aspirecig.com/aspire-tanks/nautilus/nautilus456.html) | €20 | Yes | | | | 2.0ml | 22.0mm | Yes |
@@ -51,7 +51,7 @@ Model | Price | Clearomizer | RTA | RBA | RDA | Capacity | Diameter | TPD Compli
 [Innokin - Ares](https://www.innokin.com/tanks/ares-tank/) | €35 | | Yes | | | 5.0ml | 24.0mm | |
 
 ---
-####Portable Regulated Mods
+#### Portable Regulated Mods
 Mod | Price | Width | Height | Length | Battery | Power |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Eleaf - iPower Nano](http://www.eleafworld.com/istick-power-nano/) | €20 | 23.0mm | 55.0mm | 38.0mm | 1100 mAh | 1 - 40w |
@@ -77,7 +77,7 @@ Mod | Price | Width | Height | Length | Battery | Power |
 Ehpro - MOD 101 | €25 | 22.0mm | 118.0mm | 22.0mm | 18650 x1 | 5 - 50w |
 
 ---
-####Bottom Feed Mods
+#### Bottom Feed Mods
 Mod | Price | Width | Height | Length | Battery | Power |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Eleaf - Pico Squeeze 50W](http://www.eleafworld.com/pico-squeeze/) | €15 | 23.0mm | 75.0mm | 46.0mm | 18650 x1 | Bypass / Max 50w |
@@ -85,7 +85,7 @@ Mod | Price | Width | Height | Length | Battery | Power |
 [Kanger - DripBox 160W](https://kangeronline.com/products/dripbox-160w-starter-kit?variant=17687420677) | €35 | 22.0mm | 82.0mm | 39.0mm | 18650 x2 | 7 - 160w |
 
 ---
-####DNA Mods
+#### DNA Mods
 "Our mission at Evolv is simply to make the most consistent, intuitive, and high tech electronic cigarette products on the market today.
 
 Our patented power regulation designs and patent pending temperature limiting technology allow the user to automatically regulate power and temperature thus producing unmatched consistency, safety and usability.
@@ -93,13 +93,13 @@ Our patented power regulation designs and patent pending temperature limiting te
 We are continuously innovating and developing new products for the growing e-cigarette market. We look forward to bringing these exciting new technologies to the vaping community and serving your vaping needs now and into the future."
 
 ---
-#####DNA 25
+#### #DNA 25
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 HCigar - VT25 | €65 | 23.0mm | 87.0mm | 45.0mm | 2000mAh | 1 - 25w | DNA 25 | |
 
 ---
-#####DNA 40
+#### #DNA 40
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 HCigar - VT40 | €115 | 24.0mm | 86.0mm | 46.0mm | 18650 x1 | 1 - 40w | DNA 40 | |
@@ -109,14 +109,14 @@ Vapor Shark - rDNA | €120 | 24.1mm | 82.5mm | 42.4mm | 18650 x1 | 1 - 40w | DN
 SBody - Macro | €50 | 22.0mm | 74.0mm | 35.0mm | 18650 x1 | 1 - 40w | DNA 40 | |
 
 ---
-#####DNA 60
+#### #DNA 60
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 Lost Vape - EPetite | €95 | 27.0mm | 73.0mm | 45.0mm | 18650 x1 | 1 - 60w | DNA 60 | |
 Lost Vape - ESquare | €100 | 27.0mm | 73.0mm | 63.0mm| 18650 x2 | 1 - 60w | DNA 60 | |
 
 ---
-#####DNA 75
+#### #DNA 75
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 HCigar - VT INBOX | €70 | 25.0mm | 83.0mm | 54.0mm | 18650 x1 | 1 - 75w | DNA 75 | Yes |
@@ -131,14 +131,14 @@ Lost Vape - Skar | €105 | 30.0mm | 90.0mm | 45.0mm | 18650/26650 | 1 - 75w | D
 HCigar - VT75 | €90 | 32.0mm | 89.0mm | 52.0mm | 18650/26650 | 1 - 75w | DNA 75 | |
 
 ---
-#####DNA 75C
+#### #DNA 75C
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:
 Lost Vape - Therion Dual 18650 DNA 75C | €130 | 27.0mm | 90.5mm | 54.0mm | 18650 x2 | 1 - 75w | DNA 75C | |
 HCigar - VT75C | €120 | 31.0mm | 88.0mm | 44.0mm | 18650/26650 | 1 - 75w | DNA 75C | |
 
 ---
-#####DNA 200
+#### #DNA 200
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 VaporShark - DNA 200 | €175 | 23.9mm | 89.1mm | 48.1mm | | 1 - 200w | DNA 200 | |
@@ -153,7 +153,7 @@ Vapor Shark - Vapor Flask DNA 133 | €150 | 22.5mm | 91.5mm | 62.6mm | 18650 x2
 Vapor Shark - DNA 133 | €140 | 23.4mm | 89.0mm | 54.4mm | 18650 x2 | 1 - 133w | DNA 200 | |
 
 ---
-#####DNA 250
+#### #DNA 250
 Mod | Price | Width | Height | Length | Battery | Power | Chip | Squonk |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 Vapor Shark - DNA 250 | €170 | 23.9mm | 89.1mm | 48.1mm | | 1 - 250w | DNA 250 | |
@@ -170,7 +170,7 @@ HCigar - VT250S | €135 | 39.0mm | 85.0mm | 34/50mm | 18650 x2/3 | 1 - 167/250w
 Lost Vape - Triade DNA 250 | €130 | 40.0mm | 88.0mm | 50.0mm | 18650 x3 | 1 - 250w | DNA 250 | |
 
 ---
-####Battery Chargers
+#### Battery Chargers
 Model | Price | Slots | AAA | AA | 18350 | 18500 | 18650 | 26650 | Mode 1 | Mode 2 | Mode 3 |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [XTAR VC2](http://www.xtar.cc/products_detail/productId=64.html) | €15 | 2 | Yes | Yes | Yes | Yes | Yes | Yes | 2 x 0.5A | | |

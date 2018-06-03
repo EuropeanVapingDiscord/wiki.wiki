@@ -1,4 +1,4 @@
-##This is /r/Ecr_Eu Rules
+## This is /r/Ecr_Eu Rules
 
 1. Follow the [Reddiquette](https://www.reddit.com/wiki/reddiquette)
 2. Treat a stranger as yourself.

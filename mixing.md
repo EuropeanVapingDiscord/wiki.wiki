@@ -1,6 +1,6 @@
-###Mixing Guide
+### Mixing Guide
 
-####Why mix?
+#### Why mix?
 
 * Huge financial savings compared to buying pre-made E-liquid.
 * Customize to any base ratio and nicotine strength you want.
@@ -8,29 +8,29 @@
 * Ability to customize your batch size.
 * One shots is getting more in demand so you can experience "premium" juice for cheap.
 
-####What's in E-Liquid?
+#### What's in E-Liquid?
 
-#####Propylene Glycol (PG)
+#### #Propylene Glycol (PG)
 
 PG Has a really thin consistency, like water. It adds minimal throat hit, and it produces minimal clouds. More PG content works great in atomizers that doesn't wick well as this base is relative thin in the consistency. Adding some PG can potentially increase the throat hit by a touch. Some users may experience an irritations using too much PG as a "thickly" feeling in the throat.
 
-#####Vegetable Glycerine (VG)
+#### #Vegetable Glycerine (VG)
 
 VG Has a really thick consistency, like syrup. It adds minimal throat hit, and it's the base that produces the clouds. More VG content works great if you want bigger clouds or if you want to 
 
-#####Concentrates
+#### #Concentrates
 
-#####Nicotine (Optional)
+#### #Nicotine (Optional)
 
 Nicotine is the main base that will satisfy your throat hit. Increase or decrease depending on your preferred throat hit. They are available in PG base, VG base, and in a mix also called "VPG". It's recommended to purchase your nicotine base in PG because it's easier to shake it before use. Always shake the nicotine base so the PG/VG base and the nicotine blends well together.
 
-#####Distilled Water (Optional)
+#### #Distilled Water (Optional)
 
 Distilled Water can be an alternative replacement for PG. It has the same consistency as PG, just without the irritation that some users may experience with PG, and it adds no throat hit.
 
-####Weight vs volume
+#### Weight vs volume
 
-####What you need
+#### What you need
 
 **E-liquid Bottles**
 
@@ -46,7 +46,7 @@ These are great for transferring nicotine and concentrates that doesn't have a n
 
 A Digital jewelry scale is recommended for mixing E-liquid. For extra precision your scale should measure down to .01g and support up to 250-500g. The "tare" feature is also recommended so you can reset the numbers when changing base/concentrates.
 
-####Making a recipe
+#### Making a recipe
 To make a recipe, we have to insert a few numbers. In this case, we will be using [e-Liquid-Recipes](http://e-liquid-recipes.com/). This site has a built in free e-liquid calculator that will convert volume to weight automatically for you, so you never need to worry about converting ml to gram.
 
 - **Amount to make ml:** Volume of the final product.
@@ -77,17 +77,17 @@ PG/VG-ratio: 50/50
 
 Flavor total: 2.25 ml / 2.45g (9%)
 
-####Storing
-#####Nicotine base
+#### Storing
+#### #Nicotine base
 Store your nicotine base inside glass bottles with a proper cap so the air cannot escape. Air will degradly ruin your nicotine base over time, and it's recommended that you store your nicotine in 50-100ml bottles. Do not store your nicotine base in large bottles since this will trap a lot of air inside a bottle over a long period of time. You should store your nicotine in a cool and dark room. Good way to store your nicotine base is inside fridge or a freezer since it's cool and dark. Your nicotine base will not freeze.
 
-#####PG/VG base
+#### #PG/VG base
 You can store PG/VG bases in most common E-liquid bottles (PET, LDPE, HDPE, and glass bottles). It should be stored in a cool dark room, and fridge or freezer is not required. We recommend to store your PG/VG base inside the bottles you will be mixing from.
 
-#####Concentrates
+#### #Concentrates
 Store your concentrates in the original bottle it came in. It should be stored in a cool dark room.
 
-#####E-liquid
+#### #E-liquid
 Store your E-liquid in either PET, LDPE, HDPE, or glass bottles. Try to keep it in a cool temperature, and from direct sunlight.
 
 Base | Volume | Weight

@@ -1,4 +1,4 @@
-####Ultrasonic Cleaner
+#### Ultrasonic Cleaner
 Ultrasonic Cleaner | Price | Volume | Auto-off |
 |:-----------|:------------:|:------------:|:------------:|:------------:|
 [KingRoad VGT-2000](https://www.fasttech.com/products/0/10022833/5003000-kingroad-vgt-2000-ultrasonic-cleaner-washing) | €35 | 600ml | 0.0 ~ 60min |
@@ -13,14 +13,14 @@ Ultrasonic Cleaner | Price | Volume | Auto-off |
 [GT Sonic VGT-6250](https://www.fasttech.com/products/0/10036509/7950300-gt-sonic-vgt-6250-ultrasonic-cleaner) | €35 | 2500ml | 1.5 ~ 8.0min |
 
 ---
-####Scales
+#### Scales
 Scale | Price | Readability | Capacity | Auto-off | Batteries | AC adapter | Calibration Weight |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [American Weigh Scales LB-501](https://www.amazon.co.uk/AMERICAN-WEIGH-500G-01G-SCALE/dp/B005UGBG20/ref=sr_1_1?ie=UTF8&qid=1499865799&sr=8-1&keywords=American+Weigh+Scales+LB-501) | €25 | 0.01g | 500g | | 4 x AA | Yes | 200g, 400g |
 [Mini Digital Jewelry Pocket Scale](http://www.ebay.com/itm/500g-x-0-01g-Portable-Mini-LCD-Digital-Weight-Electronic-Pocket-Jewelry-Scale-/171975224590?hash=item280a85ad0e:g:wLIAAOSw9mFWJ1jw) | €10 | 0.01g | 500g | 60s | 2 x AAA | | 500g |
 
 ---
-####Bottles
+#### Bottles
 Vendor | Glass | LDPE | HDPE | PET | "Chubby" | "Unicorn" | Location |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Vaping Bottles](https://vapingbottles.com/) | Yes | Yes | | Yes | Yes | Yes | United Kingdom |
@@ -39,7 +39,7 @@ Vendor | Glass | LDPE | HDPE | PET | "Chubby" | "Unicorn" | Location |
 [Belidim](https://belidim.si/) | Yes | Yes | | Yes | Yes | Yes | Slovenia |
 
 ---
-####Concentrates
+#### Concentrates
 Vendor | One Shot | FA | TPA | CAP | FW | INW | FLV | LA | Location |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Chefs Flavours](https://www.chefsflavours.co.uk/) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | United Kingdom |
@@ -50,7 +50,7 @@ Vendor | One Shot | FA | TPA | CAP | FW | INW | FLV | LA | Location |
 [Vapour Depot](https://vapourdepot.com/) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | United Kingdom |
 
 ---
-####PG & VG Bases 
+#### PG & VG Bases 
 Vendor | PG | VG	| VPG | Location |
 |:-----------|:------------:|:------------:|:------------:|:------------:|
 [DarkStar Vapour](http://www.darkstarvapour.co.uk/) | Yes | Yes | | United Kingdom |
@@ -60,7 +60,7 @@ Vendor | PG | VG	| VPG | Location |
 [Vapour Depot](https://vapourdepot.com/) | Yes | Yes | | United Kingdom |
 
 ---
-####Nicotine bases
+#### Nicotine bases
 Vendor | PG | VG	| VPG | mg/ml | TPD Compliant | Location |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Vapour Depot](https://vapourdepot.com/) | Yes | Yes | Yes | 20 | Yes | United Kingdom |
@@ -71,7 +71,7 @@ Vendor | PG | VG	| VPG | mg/ml | TPD Compliant | Location |
 [Pink-Mule](https://pink-mule.com/) | Yes | Yes | Yes | 3 - 100 | Yes | Denmark |
 
 ---
-####Wires
+#### Wires
 Vendor | FeCrAl | Nichrome 80 | SS 316L | SS 317L | Titanium | Location |
 |:-----------|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 [Crazy Wire Company](http://www.wireandstuff.co.uk/) | Yes | Yes | Yes | Yes | Yes | United Kingdom |

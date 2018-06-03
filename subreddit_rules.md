@@ -1,4 +1,4 @@
-###Quality.
+### Quality.
 * All posts must be in English if you have to, use [Google Translate](https://translate.google.com/)
 * No memes allowed
 
